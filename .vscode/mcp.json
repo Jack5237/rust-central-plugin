@@ -1,8 +1,0 @@
-{
-  "servers": {
-    "rust-central": {
-      "type": "http",
-      "url": "https://glorious-roadrunner-174.convex.site/mcp"
-    }
-  }
-}
