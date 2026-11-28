@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rust-central",
+  "description": "Connect Claude Code to your Rust Central servers via MCP.",
+  "owner": {
+    "name": "Rust Central",
+    "url": "https://rust-central.xyz"
+  },
+  "plugins": [
+    {
+      "name": "rust-central",
+      "description": "View your Rust servers and read, edit and toggle their module settings directly from Claude Code.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

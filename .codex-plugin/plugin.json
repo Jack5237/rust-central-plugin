@@ -1,0 +1,24 @@
+{
+  "name": "rust-central",
+  "version": "0.1.0",
+  "description": "Manage Rust Central servers and module settings through MCP.",
+  "author": {
+    "name": "Rust Central",
+    "url": "https://rust-central.xyz"
+  },
+  "homepage": "https://rust-central.xyz",
+  "repository": "https://github.com/Jack5237/rust-central",
+  "license": "MIT",
+  "keywords": ["rust", "rust-server", "mcp", "game-server", "rcon"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Rust Central",
+    "shortDescription": "Manage your Rust server modules",
+    "longDescription": "Connect Codex to Rust Central via MCP. List your Rust servers, inspect module settings, and edit or toggle modules.",
+    "developerName": "Rust Central",
+    "category": "Productivity",
+    "capabilities": ["Write"],
+    "defaultPrompt": ["List my Rust Central servers."]
+  }
+}

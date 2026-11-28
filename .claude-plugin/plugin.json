@@ -1,0 +1,28 @@
+{
+  "name": "rust-central",
+  "version": "0.1.0",
+  "description": "Manage Rust Central servers and module settings through MCP.",
+  "author": {
+    "name": "Rust Central",
+    "url": "https://rust-central.xyz"
+  },
+  "homepage": "https://rust-central.xyz",
+  "repository": "https://github.com/Jack5237/rust-central",
+  "license": "MIT",
+  "keywords": ["rust", "rust-server", "mcp", "game-server", "rcon"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Rust Central",
+    "shortDescription": "Manage your Rust server modules",
+    "longDescription": "Connect Claude Code to Rust Central via MCP. List your Rust servers, inspect module settings, and edit or toggle modules such as economy, teleportation and voting without leaving your editor.",
+    "developerName": "Rust Central",
+    "category": "Productivity",
+    "capabilities": ["MCP tools"],
+    "websiteURL": "https://rust-central.xyz",
+    "defaultPrompt": [
+      "List my Rust Central servers.",
+      "Show which modules are enabled on my server.",
+      "Turn on the teleportation module."
+    ]
+  }
+}

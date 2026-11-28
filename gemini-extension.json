@@ -1,0 +1,9 @@
+{
+  "name": "rust-central",
+  "version": "0.1.0",
+  "mcpServers": {
+    "rust-central": {
+      "httpUrl": "https://glorious-roadrunner-174.convex.site/mcp"
+    }
+  }
+}
